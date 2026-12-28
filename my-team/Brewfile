@@ -1,0 +1,17 @@
+# Brewfile - [my-team]
+#
+# Team-specific tools on top of the root Brewfile: language runtimes or version
+# managers, containers, database clients, cloud CLIs, and any installer used by
+# `tools:` in a meta.yaml (go, npm, cargo, pipx, uv). Installed by the
+# workspace-setup skill, or from a terminal with:
+#   bash .agents/scripts/brew-install.sh my-team
+#
+# Examples:
+# brew "go"
+# brew "nvm"             # then: nvm install --lts
+# brew "uv"
+# brew "rustup"
+# brew "colima"          # container runtime on macOS
+# brew "docker"
+# brew "postgresql@16"
+# brew "terraform"

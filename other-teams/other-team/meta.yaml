@@ -1,0 +1,11 @@
+# [other-team] - rename this folder and the `team:` value.
+team: other-team
+
+git_base: git@github.com:[other-org]
+
+# category -> repo names, cloned to other-teams/other-team/<category>/<repo>. Example:
+#
+# repos:
+#   web:
+#     - their-service
+repos: {}

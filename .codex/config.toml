@@ -1,0 +1,18 @@
+# Project-level Codex config. Codex loads it only when you trust this project.
+# Instructions come from AGENTS.md, skills from .agents/skills/ and project
+# agents from .codex/agents/ (a symlink to .agents/agents/); this file holds
+# the Codex-specific settings.
+
+# Ask before running anything outside the sandbox (network, writes outside the
+# workspace), which is the closest match to .claude/settings.json.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+# MCP servers. Keep this list in sync with .mcp.json (Claude Code) and the MCP
+# table in AGENTS.md. Codex does not expand ${VAR} in a url: secrets come from
+# environment variables you export in your shell, named by bearer_token_env_var,
+# env_vars or env_http_headers. Replace the example with your own servers.
+[mcp_servers.example]
+url = "https://[example-mcp-host]/mcp"
+bearer_token_env_var = "EXAMPLE_MCP_TOKEN"
+enabled = false

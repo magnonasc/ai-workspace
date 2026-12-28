@@ -1,0 +1,34 @@
+# Root workspace config: the categories every team may use, and the dev tools
+# installed for everyone by the workspace-setup skill (install-tools.sh).
+
+# Pinned dev tools for everyone, as installer -> specs. Supported installers and
+# their spec format:
+#   go     <module path>@<version>     go install
+#   npm    <package>@<version>         npm install -g
+#   cargo  <crate>@<version>           cargo install
+#   pipx   <package>==<version>        pipx install
+#   uv     <package>==<version>        uv tool install
+# The installer itself must be on PATH (add it to a Brewfile). Example:
+#
+# tools:
+#   go:
+#     - github.com/go-delve/delve/cmd/dlv@v1.28.0   # debugger
+#   npm:
+#     - nodemon@3.1.14                              # restart on file changes
+#   cargo:
+#     - cargo-watch@8.5.3                           # rebuild on file changes
+#   pipx:
+#     - httpie==3.2.4                               # HTTP client
+#   uv:
+#     - ruff==0.17.8                                # Python linter and formatter
+tools: {}
+
+categories:
+  - web
+  - apps
+  - libs
+  - demos
+  - docs
+  - infra
+  - ai
+  - freestyle

@@ -1,0 +1,15 @@
+# `pre-commit install` alone only wires the pre-commit stage; commitlint
+# needs commit-msg too, hence this default.
+default_install_hook_types: [ pre-commit, commit-msg ]
+
+repos:
+  # Add any hooks your organization mandates (secret scanning, etc.) here.
+
+  # Conventional Commits, matching .agents/rules/git.md. Applies repo-wide
+  # (commit-msg hooks can't be scoped by files:).
+  - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
+    rev: v9.27.0
+    hooks:
+      - id: commitlint
+        stages: [ commit-msg ]
+        additional_dependencies: [ "@commitlint/config-conventional" ]

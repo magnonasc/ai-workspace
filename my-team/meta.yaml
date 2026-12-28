@@ -1,0 +1,25 @@
+# [my-team] - rename this folder and the `team:` value to your team's name.
+team: my-team
+
+# Clone URLs are "<git_base>/<repo>.git". Replace [my-org] with your GitHub org,
+# or use any other SSH/HTTPS prefix (e.g. https://gitlab.com/[my-group]).
+git_base: git@github.com:[my-org]
+
+# Optional dev tools on top of the root meta.yaml set, as installer -> pinned
+# specs (installers and spec formats are listed in the root meta.yaml). Installed
+# by the workspace-setup skill. Example:
+#
+# tools:
+#   go:
+#     - github.com/go-delve/delve/cmd/dlv@v1.28.0
+tools: {}
+
+# category -> repo names. Each repo is cloned to my-team/<category>/<repo>.
+# Categories must be declared in the root meta.yaml. Example:
+#
+# repos:
+#   web:
+#     - my-service
+#   libs:
+#     - my-library
+repos: {}

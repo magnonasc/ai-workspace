@@ -1,0 +1,16 @@
+# Cloned repos and their sibling worktrees are local-only. Add one pattern per
+# team folder: depth 1 teams use <team>/*/*/, grouped teams <group>/*/*/*/.
+my-team/*/*/
+other-teams/*/*/*/
+
+# Local Claude Code settings and MCP credentials (written by .agents/scripts/mcp-setup.sh)
+.claude/settings.local.json
+*.bkp
+
+# Scratch output
+tmp/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
